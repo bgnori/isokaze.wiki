@@ -9,7 +9,7 @@ Welcome to the isokaze wiki!
   * uwanosora (https://twitter.com/uwanosora_n)
 
 
-* installedなつもりの物 ..足りなかったらissueにあげてください
+* apt-getでinstalledなつもりの物 ..足りなかったらissueにあげてください
   * vim
   * tmux
   * clojure
@@ -17,3 +17,7 @@ Welcome to the isokaze wiki!
   * scala
   * ghc
   * git
+
+
+* sourceから入れたモノ
+  * [[python3]]
