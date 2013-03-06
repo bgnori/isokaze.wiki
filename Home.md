@@ -7,3 +7,11 @@ Welcome to the isokaze wiki!
   * thinca (https://twitter.com/thinca)
   * raa0121 (https://twitter.com/raa0121)
   * uwanosora (https://twitter.com/uwanosora_n)
+
+* installed ..足りなかったらissueにあげてください
+  * vim
+  * tmux
+  * clojure
+  * leiningen
+  * scala
+  * ghc
