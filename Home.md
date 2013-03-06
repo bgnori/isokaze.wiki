@@ -6,4 +6,4 @@ Welcome to the isokaze wiki!
   * ujihisa (https://twitter.com/ujm)
   * thinca (https://twitter.com/thinca)
   * raa0121 (https://twitter.com/raa0121)
-  * uwanosora (https://twitter.com/)
+  * uwanosora (https://twitter.com/uwanosora_n)
