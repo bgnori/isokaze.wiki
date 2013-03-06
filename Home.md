@@ -16,3 +16,4 @@ Welcome to the isokaze wiki!
   * leiningen
   * scala
   * ghc
+  * git
