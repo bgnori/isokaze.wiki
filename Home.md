@@ -17,7 +17,7 @@ Welcome to the isokaze wiki!
   * scala
   * ghc
   * git
-  * [[gradle]]
+  * grooby with [[gradle]]
 
 * sourceから入れたモノ
   * [[python3]]
