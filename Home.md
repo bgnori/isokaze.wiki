@@ -18,6 +18,7 @@ Welcome to the isokaze wiki!
   * ghc
   * git
   * grooby with [[gradle]]
+  * jenkins
 
 * sourceから入れたモノ
   * [[python3]]
