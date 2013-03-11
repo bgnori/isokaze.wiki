@@ -23,3 +23,4 @@ Welcome to the isokaze wiki!
 * sourceから入れたモノ
   * [[python3]]
   * [[ruby2.0]]
+  * [[mruby]]
