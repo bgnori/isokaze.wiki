@@ -7,3 +7,5 @@
     
     Merge pull request #974 from masuidrive/change_default_gem_path
     Change default gem path.
+
+/usr/local/include/mrubyにcpした。
