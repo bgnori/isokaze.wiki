@@ -24,3 +24,4 @@ Welcome to the isokaze wiki!
   * [[python3]]
   * [[ruby2.0]]
   * [[mruby]]
+  * [[nginx]] (開発バージョン、websocketをサポートしている物)
