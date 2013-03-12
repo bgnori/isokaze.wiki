@@ -1,0 +1,1 @@
+3/12 http://nginx.org/download/nginx-1.3.14.tar.gz をbuild, install. 未設定
