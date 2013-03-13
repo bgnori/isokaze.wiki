@@ -26,4 +26,4 @@ Welcome to the isokaze wiki!
   * [[ruby2.0]]
   * [[mruby]]
   * [[nginx]] (開発バージョン、websocketをサポートしている物)
-  * [[Node.js]]
+  * [[Node.js]] 0.10.0
