@@ -20,6 +20,7 @@ Welcome to the isokaze wiki!
   * git
   * grooby with [[gradle]]
   * jenkins
+  * python-virtualenv
 
 * sourceから入れたモノ
   * [[python3]]
