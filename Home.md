@@ -14,6 +14,7 @@ Welcome to the isokaze wiki!
 
 
 * apt-getでinstalledなつもりの物 ..足りなかったらissueにあげてください
+  * jdk
   * vim
   * tmux
   * clojure
