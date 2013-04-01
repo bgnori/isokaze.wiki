@@ -3,9 +3,11 @@ Welcome to the isokaze wiki!
 * ssh 219.121.0.102 10022 
 * 一般ユーザがserviceを動かせるport 10080から10089まで。10089を含みます。
   * lingrbotとか設置する場合はここにメモしてね!
-  * clojure-lingrbot 10082
-  * plusplus-lingrbot 10083
-  * ruby-lingrbot(trunk) 10084
+  * python27bot 10080 (nori)
+  * pipe 10081 (nori)
+  * clojure-lingrbot 10082 (raa0121)
+  * plusplus-lingrbot 10083 (raa0121)
+  * ruby-lingrbot(trunk) 10084 (raa0121)
 * users
   * ujihisa (https://twitter.com/ujm)
   * thinca (https://twitter.com/thinca)
