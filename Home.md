@@ -1,3 +1,9 @@
+Notice:
+
+ UPS不調＋原因調査のためしばらく落とします。
+
+
+
 Welcome to the isokaze wiki!
 
 * ssh 219.121.0.102 10022 
