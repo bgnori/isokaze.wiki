@@ -1,7 +1,8 @@
 Notice:
 
  UPS不調＋原因調査のためしばらく落とします。
-
+ 
+原因機材: http://www.omron.co.jp/ese/ups/product/bn100-140xs/bn100-140xs.html bn100 xs
 
 
 Welcome to the isokaze wiki!
