@@ -35,6 +35,7 @@ Welcome to the isokaze wiki!
   * grooby with [[gradle]]
   * jenkins
   * python-virtualenv
+  * graphviz
 
 * sourceから入れたモノ
   * [[python3]]
