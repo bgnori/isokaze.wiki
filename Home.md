@@ -16,12 +16,13 @@ Welcome to the isokaze wiki!
   * clojure-lingrbot 10082 (raa0121)
   * plusplus-lingrbot 10083 (raa0121)
   * ruby-lingrbot(trunk) 10084 (raa0121)
+
 * users
   * ujihisa (https://twitter.com/ujm)
   * thinca (https://twitter.com/thinca)
   * raa0121 (https://twitter.com/raa0121)
   * uwanosora (https://twitter.com/uwanosora_n)
-
+  * mattn (https://twitter.com/mattn_jp)
 
 * apt-getでinstalledなつもりの物 ..足りなかったらissueにあげてください
   * jdk
