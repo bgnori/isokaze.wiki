@@ -24,6 +24,7 @@ Welcome to the isokaze wiki!
   * uwanosora (https://twitter.com/uwanosora_n)
   * mattn (https://twitter.com/mattn_jp)
 
+
 * apt-getでinstalledなつもりの物 ..足りなかったらissueにあげてください
   * jdk
   * vim
