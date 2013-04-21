@@ -1,0 +1,22 @@
+* nginxのserver のなかでproxy passします。継続的にサービスを立てる場合は10080~portではなくてこちらをご利用ください。
+
+* subdomain用意済み
+  * thica.tonic-water.com
+  * raa0121.tonic-water.com
+  * ujihisa.tonic-water.com
+
+* 用意予定
+  * mattn.tonic-water.com
+  * uwanosora.tonic-water.com
+  * momonga.tonic-water.com
+
+* to do
+  * proxy_passを設定する
+  * 負荷監視
+
+* memo
+  * userが立てているproxyが負荷を大きくする場合は手段を講じる
+
+* 関連項目
+ * #2
+ * #3
