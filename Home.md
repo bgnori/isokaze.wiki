@@ -18,7 +18,8 @@ Welcome to the isokaze wiki!
   * plusplus-lingrbot 10083 (raa0121)
   * ruby-lingrbot(trunk) 10084 (raa0121)
   * jruby-lingrbot 10085 (ujihisa)
-* [[ユーザ用subdomain]]
+* [ユーザ用subdomain](https://github.com/bgnori/isokaze/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E7%94%A8subdomain%E3%81%A8proxy-pass%E8%A8%AD%E5%AE%9A)
+
 * users
   * ujihisa (https://twitter.com/ujm)
   * thinca (https://twitter.com/thinca)
