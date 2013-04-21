@@ -16,6 +16,7 @@ Welcome to the isokaze wiki!
   * clojure-lingrbot 10082 (raa0121)
   * plusplus-lingrbot 10083 (raa0121)
   * ruby-lingrbot(trunk) 10084 (raa0121)
+  * jruby-lingrbot 10085 (ujihisa)
 
 * users
   * ujihisa (https://twitter.com/ujm)
