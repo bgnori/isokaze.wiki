@@ -9,7 +9,8 @@ UPS不調＋原因調査のため、停止していました。
 Welcome to the isokaze wiki!
 
 * ssh 219.121.0.102 10022 
-* 一般ユーザがserviceを動かせるport 10080から10089まで。10089を含みます。
+
+* 一般ユーザがserviceを動かせる、外部に解放されたport 10080から10089まで。10089を含みます。テスト用ということで。継続的な利用は<username>.tonic-water.comからproxy passされるものを各自reverse proxyなりなんなりでお願いします。
   * lingrbotとか設置する場合はここにメモしてね!
   * python27bot 10080 (nori)
   * pipe 10081 (nori)
@@ -17,7 +18,7 @@ Welcome to the isokaze wiki!
   * plusplus-lingrbot 10083 (raa0121)
   * ruby-lingrbot(trunk) 10084 (raa0121)
   * jruby-lingrbot 10085 (ujihisa)
-
+* [[ユーザ用subdomain]]
 * users
   * ujihisa (https://twitter.com/ujm)
   * thinca (https://twitter.com/thinca)
