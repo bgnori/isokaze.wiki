@@ -39,6 +39,7 @@ Welcome to the isokaze wiki!
   * jenkins
   * python-virtualenv
   * graphviz
+  * golang (go version go1)
 
 * sourceから入れたモノ
   * [[python3]]
