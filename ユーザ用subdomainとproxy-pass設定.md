@@ -1,5 +1,5 @@
 * nginxのserver のなかでproxy passします。継続的にサービスを立てる場合は10080~portではなくてこちらをご利用ください。
-  * reverse proxy
+  * [[reverse proxy]]
 * subdomain用意済み
   * thica.tonic-water.com
   * raa0121.tonic-water.com
