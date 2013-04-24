@@ -1,6 +1,6 @@
 * nginxのserver のなかでproxy passします。継続的にサービスを立てる場合は10080~portではなくてこちらをご利用ください。
   * [[reverse proxy]]
-* subdomain用意済み
+* subdomain用意済み (/etc/nginx/sites-enabled/を参照のこと)
   * raa0121.tonic-water.com => http://localhost:11001;
   * thica.tonic-water.com => http://localhost:11002;
   * ujihisa.tonic-water.com => http://localhost:11003;
