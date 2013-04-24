@@ -9,7 +9,6 @@
   * momonga.tonic-water.com (userとしての追加は5月中) => http://localhost:11007;
 
 * to do
-  * proxy_passを設定する
   * 負荷監視
 
 * memo
