@@ -4,3 +4,10 @@
   * <a href="http://www.sinatrarb.com/configuration.html">ruby sinatra</a> なら set: bindとかです
 
 * テスト用ということで。継続的な利用は<username>.tonic-water.comからproxy passされるものを各自reverse proxyなりなんなりでお願いします。
+  * python27bot 10080 (nori)
+  * pipe 10081 (nori)
+  * clojure-lingrbot 10082 (raa0121)
+  * plusplus-lingrbot 10083 (raa0121)
+  * ruby-lingrbot(trunk) 10084 (raa0121)
+  * jruby-lingrbot 10085 (ujihisa)
+  * today-bot 10086 (mattn)
