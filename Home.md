@@ -29,6 +29,7 @@ Welcome to the isokaze wiki!
   * python-virtualenv
   * graphviz
   * golang (go version go1)
+  * nkf
 
 * sourceから入れたモノ
   * [[python3]]
