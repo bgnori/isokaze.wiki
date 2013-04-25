@@ -1,6 +1,9 @@
 Welcome to the isokaze wiki!
 
 * ssh 219.121.0.102 10022 
+* 利用にあたって
+  * 商用利用はできません。(VMwareのライセンス上の制限)
+  * Diskは節約してください、というかデータをおくな。何の保証無しだし、容量も少ないです。だいたいDropboxとかあるでしょ？
 
 * [[How to test your app]] 
   * lingrbotとか設置する場合はここにメモしてね!
