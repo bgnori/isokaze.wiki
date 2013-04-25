@@ -11,3 +11,4 @@
   * ruby-lingrbot(trunk) 10084 (raa0121)
   * jruby-lingrbot 10085 (ujihisa)
   * today-bot 10086 (mattn)
+  * english-bot 10087 (mattn)
