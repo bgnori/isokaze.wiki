@@ -43,4 +43,5 @@ Welcome to the isokaze wiki!
   * [[Sage]] 5.8
 
 * 過去のNotice
+  * 2013/4/25 (JST) 1715-1730に再起動を行いました。
   * [[UPS関係]]
