@@ -41,6 +41,7 @@ Welcome to the isokaze wiki!
   * [[nginx]] (開発バージョン、websocketをサポートしている物)
   * [[Node.js]] 0.10.0
   * [[Sage]] 5.8
+  * [[llvm]] 3.2
 
 * 過去のNotice
   * 2013/4/25 (JST) 1715-1730に再起動を行いました。
