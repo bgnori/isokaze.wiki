@@ -34,7 +34,7 @@ Welcome to the isokaze wiki!
   * golang (go version go1)
   * nkf
 
-* sourceから入れたモノ
+* sourceから入れたモノ　(checkinstallすること...)
   * [[python3]]
   * [[ruby2.0]]
   * [[mruby]]
