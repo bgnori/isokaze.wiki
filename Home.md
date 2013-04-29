@@ -42,6 +42,7 @@ Welcome to the isokaze wiki!
   * [[Node.js]] 0.10.0
   * [[Sage]] 5.8
   * [[llvm]] 3.2
+  * [[redis]] 2.6.12
 
 * 過去のNotice
   * [[checkinstallに関連して起きたと思われる問題]]
