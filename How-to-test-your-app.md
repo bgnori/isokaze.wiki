@@ -12,3 +12,5 @@
   * jruby-lingrbot 10085 (ujihisa)
   * today-bot 10086 (mattn)
   * english-bot 10087 (mattn)
+  * rubinius-lingrbot 10088 (ujihisa)
+  * redis-lingrbot 10089 (ujihisa)
