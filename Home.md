@@ -44,5 +44,6 @@ Welcome to the isokaze wiki!
   * [[llvm]] 3.2
 
 * 過去のNotice
+  * [[checkinstallに関連して起きたと思われる問題]]
   * 2013/4/25 (JST) 1715-1730に再起動を行いました。
   * [[UPS関係]]
