@@ -1,4 +1,5 @@
 Welcome to the isokaze wiki!
+* Notice: momongaさんが追加されました。
 
 * ssh 219.121.0.102 10022 
 * 利用にあたって
@@ -18,7 +19,7 @@ Welcome to the isokaze wiki!
   * raa0121 (https://twitter.com/raa0121)
   * uwanosora (https://twitter.com/uwanosora_n)
   * mattn (https://twitter.com/mattn_jp)
-  * momonga (https://twitter.com/supermonoga) 5/中に追加予定
+  * momonga (https://twitter.com/supermonoga)
 
 * apt-getでinstalledなつもりの物 ..足りなかったらissueにあげてください
   * jdk
