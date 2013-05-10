@@ -14,3 +14,4 @@
   * english-bot 10087 (mattn)
   * rubinius-lingrbot 10088 (ujihisa)
   * redis-lingrbot 10089 (ujihisa)
+  * godreader 10090 (mattn)
