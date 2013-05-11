@@ -1,5 +1,5 @@
 Welcome to the isokaze wiki!
-* Notice: momongaさんが追加されました。
+* [[Portの割り当てポリシー]]の変更を検討しています。
 
 * ssh 219.121.0.102 10022 
 * 利用にあたって
@@ -48,6 +48,7 @@ Welcome to the isokaze wiki!
   * [[redis]] 2.6.12
 
 * 過去のNotice
+  * Notice: momongaさんが追加されました。
   * [[checkinstallに関連して起きたと思われる問題]]
   * 2013/4/25 (JST) 1715-1730に再起動を行いました。
   * [[UPS関係]]
