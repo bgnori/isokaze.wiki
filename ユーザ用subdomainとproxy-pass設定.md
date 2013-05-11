@@ -6,7 +6,7 @@
   * ujihisa.tonic-water.com => http://localhost:11003;
   * uwanosora.tonic-water.com => http://localhost:11004;
   * mattn.tonic-water.com => http://localhost:11006;
-  * momonga.tonic-water.com (userとしての追加は5月中) => http://localhost:11007;
+  * momonga.tonic-water.com => http://localhost:11007;
 
 * to do
   * 負荷監視
