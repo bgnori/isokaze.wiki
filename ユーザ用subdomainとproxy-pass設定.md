@@ -15,5 +15,6 @@
   * userが立てているproxyが負荷を大きくする場合は手段を講じる
 
 * 関連項目
+ * [[Portの割り当てポリシー]]
  * [issue #2 Domain](https://github.com/bgnori/isokaze/issues/2)
  * [issue #3 port 80 mapping](https://github.com/bgnori/isokaze/issues/3)
