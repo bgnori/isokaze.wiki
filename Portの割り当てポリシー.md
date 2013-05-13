@@ -23,6 +23,8 @@
 
 意見があればどうぞ!
 
+# ポートの割り当て
+
 |ポート      |ユーザ       |割り当て                 |
 |-----------|------------|-------------------------|
 |11101-11199|raa0121     |raa0121.tonic-water.com  |
@@ -31,6 +33,7 @@
 |11401-11499|uwanosora   |uwanosora.tonic-water.com|
 |11601-11699|mattn       |mattn.tonic-water.com    |
 |11701-11799|supermomonga|momonga.tonic-water.com  |
+
 
    * uname, id, port
    * raa0121 1001
