@@ -13,8 +13,6 @@
     >>> def portcal(n):
     ...     return 11000+100*(n - 1000), 11099+100*(n-1000)
 
-|ポート      |割り当て| id |
-|-----------|-------|
 現状カオスですが、reverse proxyへの移住が進む過程で、各ユーザが必要とするportが増えてくるためその衝突を防ぐためです。
 
  * 2013/5/11時点での案
@@ -25,14 +23,14 @@
 
 意見があればどうぞ!
 
-|ポート|ユーザ       |割り当て                 |
-|-----|------------|-------------------------|
-|11001|raa0121     |raa0121.tonic-water.com  |
-|11001|thinca      |thica.tonic-water.com    |
-|11001|ujihisa     |ujihisa.tonic-water.com  |
-|11001|uwanosora   |uwanosora.tonic-water.com|
-|11001|mattn       |mattn.tonic-water.com    |
-|11001|supermomonga|momonga.tonic-water.com  |
+|ポート      |ユーザ       |割り当て                 |
+|-----------|------------|-------------------------|
+|11101-11199|raa0121     |raa0121.tonic-water.com  |
+|11201-11299|thinca      |thica.tonic-water.com    |
+|11301-11399|ujihisa     |ujihisa.tonic-water.com  |
+|11401-11499|uwanosora   |uwanosora.tonic-water.com|
+|11601-11699|mattn       |mattn.tonic-water.com    |
+|11701-11799|supermomonga|momonga.tonic-water.com  |
 
    * uname, id, port
    * raa0121 1001
