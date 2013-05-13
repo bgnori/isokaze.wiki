@@ -15,3 +15,4 @@
   * rubinius-lingrbot 10088 (ujihisa)
   * redis-lingrbot 10089 (ujihisa)
   * godreader 10090 (mattn)
+  * goreman 10091 (mattn)
