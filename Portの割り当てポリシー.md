@@ -30,7 +30,7 @@
 |-----------|-------------------------|------------|
 |11100-11110|raa0121.tonic-water.com  |raa0121     |
 |11111-11199|                         |raa0121     |
-|11200-11210|thica.tonic-water.com    |thinca      |
+|11200-11210|thinca.tonic-water.com   |thinca      |
 |11211-11299|                         |thinca      |
 |11300-11310|ujihisa.tonic-water.com  |ujihisa     |
 |11311-11399|                         |ujihisa     |
