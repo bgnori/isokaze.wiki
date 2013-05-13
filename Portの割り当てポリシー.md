@@ -25,13 +25,14 @@
 
 意見があればどうぞ!
 
-|ポート|担当|割り当て|
-|11001|raa0121|raa0121.tonic-water.com|
-|11001|thinca|thica.tonic-water.com|
-|11001|ujihisa|ujihisa.tonic-water.com|
-|11001|uwanosora|uwanosora.tonic-water.com|
-|11001|mattn|mattn.tonic-water.com|
-|11001|supermomonga|momonga.tonic-water.com|
+|ポート|担当        |割り当て                  |
+|-----|------------|-------------------------|
+|11001|raa0121     |raa0121.tonic-water.com  |
+|11001|thinca      |thica.tonic-water.com    |
+|11001|ujihisa     |ujihisa.tonic-water.com  |
+|11001|uwanosora   |uwanosora.tonic-water.com|
+|11001|mattn       |mattn.tonic-water.com    |
+|11001|supermomonga|momonga.tonic-water.com  |
 
    * uname, id, port
    * raa0121 1001
