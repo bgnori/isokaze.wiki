@@ -26,11 +26,17 @@
 
 # ポートの割り当て
 
-|ポート      |ユーザ       |割り当て                 |
-|-----------|------------|-------------------------|
-|11100-11199|raa0121     |raa0121.tonic-water.com  |
-|11200-11299|thinca      |thica.tonic-water.com    |
-|11300-11399|ujihisa     |ujihisa.tonic-water.com  |
-|11400-11499|uwanosora   |uwanosora.tonic-water.com|
-|11600-11699|mattn       |mattn.tonic-water.com    |
-|11700-11799|momonga     |momonga.tonic-water.com  |
+|ポート     |割り当て                 |ユーザ      |
+|-----------|-------------------------|------------|
+|11100-11110|raa0121.tonic-water.com  |raa0121     |
+|11111-11199|                         |raa0121     |
+|11200-11210|thica.tonic-water.com    |thinca      |
+|11211-11299|                         |thinca      |
+|11300-11310|ujihisa.tonic-water.com  |ujihisa     |
+|11311-11399|                         |ujihisa     |
+|11400-11410|uwanosora.tonic-water.com|uwanosora   |
+|11411-11499|                         |uwanosora   |
+|11600-11610|mattn.tonic-water.com    |mattn       |
+|11611-11699|                         |mattn       |
+|11700-11710|momonga.tonic-water.com  |momonga     |
+|11711-11799|                         |momonga     |
