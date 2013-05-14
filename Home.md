@@ -26,6 +26,7 @@ How to:
   * uwanosora (https://twitter.com/uwanosora_n)
   * mattn (https://twitter.com/mattn_jp)
   * momonga (https://twitter.com/supermonoga)
+  * aoisensi (https://twitter.com/aoisensi)
 
 * apt-getでinstalledなつもりの物 ..足りなかったらissueにあげてください
   * jdk
