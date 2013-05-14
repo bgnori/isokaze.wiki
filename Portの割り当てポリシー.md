@@ -22,7 +22,8 @@
 |1003|ujihisa     |
 |1004|uwanosora   |
 |1006|mattn       |
-|1007|supermomonga|
+|1007|momonga     |
+|1008|aoisensi    |
 
 # ポートの割り当て
 
@@ -40,3 +41,5 @@
 |11611-11699|                         |mattn       |
 |11700-11710|momonga.tonic-water.com  |momonga     |
 |11711-11799|                         |momonga     |
+|11800-11810|aoisensi.tonic-water.com |aoisensi    |
+|11811-11899|                         |aoisensi    |
