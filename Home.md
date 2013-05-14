@@ -1,7 +1,7 @@
 Welcome to the isokaze wiki!
 
 Notice:
-
+* go 1.1を入れました
 * 2013/5/13 1600-1730で断続的に再起動がありました。
 * [[Portの割り当てポリシー]]の変更しました。
 
@@ -52,6 +52,7 @@ How to:
   * [[Sage]] 5.8
   * [[llvm]] 3.2
   * [[redis]] 2.6.12
+  * [[golang]] 1.1
 
 * 過去のNotice
   * Notice: momongaさんが追加されました。
