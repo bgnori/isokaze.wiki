@@ -7,6 +7,7 @@
   * uwanosora.tonic-water.com => http://localhost:11400;
   * mattn.tonic-water.com => http://localhost:11600;
   * momonga.tonic-water.com => http://localhost:11700;
+  * aoisensi.tonic-water.com => http://localhost:11800;
 
 * to do
   * 負荷監視
