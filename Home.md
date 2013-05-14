@@ -1,6 +1,8 @@
 Welcome to the isokaze wiki!
 
 Notice:
+* ruby 2.0.0-p195, Python3.3.1を入れました。
+* aoisensiさんを歓迎しましょう!
 * go 1.1を入れました
 * 2013/5/13 1600-1730で断続的に再起動がありました。
 * [[Portの割り当てポリシー]]の変更しました。
