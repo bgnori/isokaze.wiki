@@ -20,6 +20,7 @@ How to:
   * lingrbotとか設置する場合はここにメモしてね!
 
 * [ユーザ用subdomain](https://github.com/bgnori/isokaze/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E7%94%A8subdomain%E3%81%A8proxy-pass%E8%A8%AD%E5%AE%9A)
+   * [[userscript]]
 
 * users
   * ujihisa (https://twitter.com/ujm)
