@@ -5,3 +5,6 @@
     * ~/.userstartupを実行可能にして配置する。
 
  * [実装と実行例](https://gist.github.com/bgnori/5582573)
+
+ * 関連情報
+     * [sudo](http://linuxjm.sourceforge.jp/html/sudo/man8/sudo.8.html)
