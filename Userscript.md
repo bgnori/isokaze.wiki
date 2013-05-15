@@ -4,4 +4,4 @@
  * How to use
     * ~/.userstartupを実行可能にして配置する。
 
- * 実装と実行例
+ * [実装と実行例](https://gist.github.com/bgnori/5582573)
