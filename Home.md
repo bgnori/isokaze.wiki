@@ -1,13 +1,9 @@
-Welcome to the isokaze wiki!
+# Welcome to the isokaze wiki!
 
-Notice:
-* ruby 2.0.0-p195, Python3.3.1を入れました。
-* aoisensiさんを歓迎しましょう!
-* go 1.1を入れました
-* 2013/5/13 1600-1730で断続的に再起動がありました。
-* [[Portの割り当てポリシー]]の変更しました。
+## Notice:
+ * 再起動しました　2013-5-23-2216頃
 
-How to:
+## How to:
 
 * ssh 219.121.0.102 10022 
 * 利用にあたって
@@ -22,7 +18,7 @@ How to:
 * [ユーザ用subdomain](https://github.com/bgnori/isokaze/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E7%94%A8subdomain%E3%81%A8proxy-pass%E8%A8%AD%E5%AE%9A)
    * [[userscript]]
 
-* users
+## users
   * ujihisa (https://twitter.com/ujm)
   * thinca (https://twitter.com/thinca)
   * raa0121 (https://twitter.com/raa0121)
@@ -31,7 +27,7 @@ How to:
   * momonga (https://twitter.com/supermonoga)
   * aoisensi (https://twitter.com/aoisensi)
 
-* apt-getでinstalledなつもりの物 ..足りなかったらissueにあげてください
+## apt-getでinstalledなつもりの物 ..足りなかったらissueにあげてください
   * jdk
   * vim
   * tmux
@@ -47,7 +43,7 @@ How to:
   * golang (go version go1)
   * nkf
 
-* sourceから入れたモノ　(checkinstallすること...)
+## sourceから入れたモノ　(checkinstallすること...)
   * [[python3]]
   * [[ruby2.0]]
   * [[mruby]]
@@ -58,8 +54,14 @@ How to:
   * [[redis]] 2.6.12
   * [[golang]] 1.1
 
-* 過去のNotice
-  * Notice: momongaさんが追加されました。
-  * [[checkinstallに関連して起きたと思われる問題]]
-  * 2013/4/25 (JST) 1715-1730に再起動を行いました。
-  * [[UPS関係]]
+## 過去のNotice
+
+* ruby 2.0.0-p195, Python3.3.1を入れました。
+* aoisensiさんを歓迎しましょう!
+* go 1.1を入れました
+* 2013/5/13 1600-1730で断続的に再起動がありました。
+* [[Portの割り当てポリシー]]の変更しました。
+* Notice: momongaさんが追加されました。
+* [[checkinstallに関連して起きたと思われる問題]]
+* 2013/4/25 (JST) 1715-1730に再起動を行いました。
+* [[UPS関係]]
