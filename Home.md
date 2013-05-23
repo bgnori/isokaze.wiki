@@ -27,7 +27,7 @@
   * momonga (https://twitter.com/supermonoga)
   * aoisensi (https://twitter.com/aoisensi)
 
-## apt-getでinstalledなつもりの物 ..足りなかったらissueにあげてください
+## apt-getでinstalledなつもりの物 
   * jdk
   * vim
   * tmux
@@ -43,7 +43,7 @@
   * golang (go version go1)
   * nkf
 
-## sourceから入れたモノ　(checkinstallすること...)
+## sourceから入れたモノ
   * [[python3]]
   * [[ruby2.0]]
   * [[mruby]]
