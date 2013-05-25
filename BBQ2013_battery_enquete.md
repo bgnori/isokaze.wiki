@@ -16,12 +16,12 @@ BBQ当日は日曜日なので、予めレンタルして手元に持ってお�
 持ってくるノートPCや（必要であればガジェット類）のバッテリ具合を書いてください。
 
 |名前|マシン|最低稼働時間予想|おそらく3時間くらいならいけるよ予想|
-|---|-----|-------------|:---------------------------:|
-|bgnori|np nc4200|90min|120min|
-|raa0121|ASUS K53U|2時間半くらい|○|
-|supermomonga|MacBook Air|2時間半くらい|○|
-|supermomonga|WiMAXモバイルルータ|3時間半くらい（ノートPCからUSB給電可）|○|
-|supermomonga|iPad|UST放送で3時間くらい？|○|
-|thinca||||
-|miio|MacBook Pro|HyperJuice合わせt3時間半〜4時間くらい|○|
-|rbtnn||||
+|---|-----|-------------|:---------------------------:|:---------:|
+|bgnori|np nc4200|90min|X|65W|
+|raa0121|ASUS K53U|2時間半くらい|○||
+|supermomonga|MacBook Air|2時間半くらい|○||
+|supermomonga|WiMAXモバイルルータ|3時間半くらい（ノートPCからUSB給電可）|○||
+|supermomonga|iPad|UST放送で3時間くらい？|○||
+|thinca|||||
+|miio|MacBook Pro|HyperJuice合わせt3時間半〜4時間くらい|○||
+|rbtnn|||||
