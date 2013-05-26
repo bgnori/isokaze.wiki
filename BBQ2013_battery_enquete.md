@@ -22,6 +22,6 @@ BBQ当日は日曜日なので、予めレンタルして手元に持ってお�
 |supermomonga|MacBook Air|2時間半くらい|○||
 |supermomonga|WiMAXモバイルルータ|3時間半くらい（ノートPCからUSB給電可）|○||
 |supermomonga|iPad|UST放送で3時間くらい？|○||
-|thinca|||||
+|thinca|Gateway EC19C-N52C|3時間弱|△||
 |miio|MacBook Pro|HyperJuice合わせて3時間半〜4時間くらい|○||
 |rbtnn|||||
