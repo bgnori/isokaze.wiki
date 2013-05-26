@@ -23,6 +23,7 @@ BBQ当日は日曜日なので、予めレンタルして手元に持ってお�
 |---|-----|-------------|:---------------------------:|---------|
 |bgnori|np nc4200|90min|X|65W|
 |raa0121|ASUS K53U|2時間半くらい|○||
+|raa0121|Nexus7|[10時間](http://www.google.co.jp/nexus/7)らしい|○||
 |supermomonga|MacBook Air|2時間半くらい|○||
 |supermomonga|WiMAXモバイルルータ|3時間半くらい（ノートPCからUSB給電可）|○||
 |supermomonga|iPad|UST放送で3時間くらい？|○||
