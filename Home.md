@@ -43,6 +43,9 @@
   * golang (go version go1)
   * nkf
 
+## binaryを入れた物
+  * [[PhantomJS]] with PyPhantomJS
+
 ## sourceから入れたモノ
   * [[python3]]
   * [[ruby2.0]]
