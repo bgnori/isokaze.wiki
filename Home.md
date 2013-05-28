@@ -44,7 +44,7 @@
   * nkf
 
 ## binaryを入れた物
-  * [[PhantomJS]] with PyPhantomJS
+  * [[PhantomJS]] 1.9.0 with PyPhantomJS
 
 ## sourceから入れたモノ
   * [[python3]]
