@@ -10,6 +10,7 @@
 
 * 実施(2013/5/13)
   * 計算式
+
     >>> def portcal(n):
     ...     return 11000+100*(n - 1000), 11099+100*(n-1000)
 
@@ -24,22 +25,25 @@
 |1006|mattn       |
 |1007|momonga     |
 |1008|aoisensi    |
+|1009|sbwhitecap  |
 
 # ポートの割り当て
 
 |ポート     |割り当て                 |ユーザ      |
-|-----------|-------------------------|------------|
-|11100-11110|raa0121.tonic-water.com  |raa0121     |
-|11111-11199|                         |raa0121     |
-|11200-11210|thinca.tonic-water.com   |thinca      |
-|11211-11299|                         |thinca      |
-|11300-11310|ujihisa.tonic-water.com  |ujihisa     |
-|11311-11399|                         |ujihisa     |
-|11400-11410|uwanosora.tonic-water.com|uwanosora   |
-|11411-11499|                         |uwanosora   |
-|11600-11610|mattn.tonic-water.com    |mattn       |
-|11611-11699|                         |mattn       |
-|11700-11710|momonga.tonic-water.com  |momonga     |
-|11711-11799|                         |momonga     |
-|11800-11810|aoisensi.tonic-water.com |aoisensi    |
-|11811-11899|                         |aoisensi    |
+|-----------|--------------------------|------------|
+|11100-11110|raa0121.tonic-water.com   |raa0121     |
+|11111-11199|                          |raa0121     |
+|11200-11210|thinca.tonic-water.com    |thinca      |
+|11211-11299|                          |thinca      |
+|11300-11310|ujihisa.tonic-water.com   |ujihisa     |
+|11311-11399|                          |ujihisa     |
+|11400-11410|uwanosora.tonic-water.com |uwanosora   |
+|11411-11499|                          |uwanosora   |
+|11600-11610|mattn.tonic-water.com     |mattn       |
+|11611-11699|                          |mattn       |
+|11700-11710|momonga.tonic-water.com   |momonga     |
+|11711-11799|                          |momonga     |
+|11800-11810|aoisensi.tonic-water.com  |aoisensi    |
+|11811-11899|                          |aoisensi    |
+|11900-11910|sbwhitecap.tonic-water.com|sbwhitecap  |
+|11911-11999|                          |sbwhitecap  |
