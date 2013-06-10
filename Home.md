@@ -1,7 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
- * 再起動しました　2013-5-23-2216頃
+ * sbwhitecapさんを追加しました。
 
 ## How to:
 
@@ -26,6 +26,7 @@
   * mattn (https://twitter.com/mattn_jp)
   * momonga (https://twitter.com/supermonoga)
   * aoisensi (https://twitter.com/aoisensi)
+  * sbwhitecap (https://twitter.com/sbwhitecap)
 
 ## apt-getでinstalledなつもりの物 
   * jdk
@@ -58,7 +59,7 @@
   * [[golang]] 1.1
 
 ## 過去のNotice
-
+* 再起動しました　2013-5-23-2216頃
 * ruby 2.0.0-p195, Python3.3.1を入れました。
 * aoisensiさんを歓迎しましょう!
 * go 1.1を入れました
