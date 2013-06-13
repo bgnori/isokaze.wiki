@@ -1,6 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2013/6/13 10:00JSTごろ再起動しました
  * sbwhitecapさんを追加しました。
 
 ## How to:
