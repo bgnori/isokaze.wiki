@@ -1,6 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2013/6/15 10:00JSTごろ、VMwareのインスタンスを殺して再起動しました。原因不明
  * 2013/6/14 10:40JSTごろ再起動しました (isokaze/ubuntu のkernel update)
  * 2013/6/13 10:00JSTごろ再起動しました (host側の kernel update)
  * sbwhitecapさんを追加しました。
