@@ -1,6 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * nginxの設定が変更されました。 proxy_set_header Host $http_host;
  * 2013/6/16 22:00JST DNS hosting業者を変更しました。古いDNS hostingもまだ使われています。
  * 2013/6/15 10:00JSTごろ、VMwareのインスタンスを殺して再起動しました。原因不明
  * 2013/6/14 10:40JSTごろ再起動しました (isokaze/ubuntu のkernel update)
