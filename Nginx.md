@@ -3,7 +3,7 @@
 ## proxy_pass関係
 
         location / {
-                proxy_pass        http://localhost:<port>;
+                proxy_pass        http://localhost:<port>$request_uri;
                 proxy_set_header  Host $http_host;
                 proxy_set_header  X-Real-IP  $remote_addr;
         }
