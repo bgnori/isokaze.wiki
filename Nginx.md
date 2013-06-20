@@ -7,3 +7,4 @@
 　　　　　        proxy_set_header  Host $http_host;
                 proxy_set_header  X-Real-IP  $remote_addr;
         }
+
