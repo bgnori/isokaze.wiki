@@ -8,3 +8,5 @@
                 proxy_set_header  X-Real-IP  $remote_addr;
         }
 
+* 参考
+  * [Tip: keep the Host header via nginx proxy_pass](http://www.simplicidade.org/notes/archives/2011/02/nginx_proxy_host_header.html)
