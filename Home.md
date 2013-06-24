@@ -1,12 +1,8 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
- * nginxの設定が変更されました。 proxy_set_header Host $http_host;
- * 2013/6/16 22:00JST DNS hosting業者を変更しました。古いDNS hostingもまだ使われています。
- * 2013/6/15 10:00JSTごろ、VMwareのインスタンスを殺して再起動しました。原因不明
- * 2013/6/14 10:40JSTごろ再起動しました (isokaze/ubuntu のkernel update)
- * 2013/6/13 10:00JSTごろ再起動しました (host側の kernel update)
- * sbwhitecapさんを追加しました。
+ * 2013/6/24 23:40JSTごろ、、VMwareのインスタンスを殺して再起動しました。原因不明
+
 
 ## How to:
 
@@ -64,6 +60,13 @@
   * [[golang]] 1.1
 
 ## 過去のNotice
+
+* nginxの設定が変更されました。 proxy_set_header Host $http_host;
+* 2013/6/16 22:00JST DNS hosting業者を変更しました。古いDNS hostingもまだ使われています。
+* 2013/6/15 10:00JSTごろ、VMwareのインスタンスを殺して再起動しました。原因不明
+* 2013/6/14 10:40JSTごろ再起動しました (isokaze/ubuntu のkernel update)
+* 2013/6/13 10:00JSTごろ再起動しました (host側の kernel update)
+* sbwhitecapさんを追加しました。
 * 再起動しました　2013-5-23-2216頃
 * ruby 2.0.0-p195, Python3.3.1を入れました。
 * aoisensiさんを歓迎しましょう!
