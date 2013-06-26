@@ -25,7 +25,7 @@
   * raa0121 (https://twitter.com/raa0121)
   * uwanosora (https://twitter.com/uwanosora_n)
   * mattn (https://twitter.com/mattn_jp)
-  * momonga (https://twitter.com/supermomoga)
+  * momonga (https://twitter.com/supermomonga)
   * aoisensi (https://twitter.com/aoisensi)
   * sbwhitecap (https://twitter.com/sbwhitecap)
 
