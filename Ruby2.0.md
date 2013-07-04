@@ -5,7 +5,7 @@ nori@isokaze:~/work/ruby$ which ruby
 nori@isokaze:~/work/ruby$ ruby -v
 ruby 2.0.0p247 (2013-06-27 revision 41674) [x86_64-linux]
 </pre>
-
+* ?
 <pre>
 nori@isokaze:~/work/ruby/ruby-2.0.0-p195$ which ruby
 /usr/local/bin/ruby
