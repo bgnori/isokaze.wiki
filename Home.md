@@ -1,6 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2013/7/04 13:00JST Ruby 2.0.0.p247
  * 2013/6/24 23:40JSTごろ、、VMwareのインスタンスを殺して再起動しました。原因不明
 
 
