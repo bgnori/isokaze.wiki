@@ -2,7 +2,7 @@
   * [[reverse proxy]]
 * subdomain用意済み (/etc/nginx/sites-enabled/を参照のこと)
   * raa0121.tonic-water.com => http://localhost:11100;
-  * thica.tonic-water.com => http://localhost:11200;
+  * thinca.tonic-water.com => http://localhost:11200;
   * ujihisa.tonic-water.com => http://localhost:11300;
   * uwanosora.tonic-water.com => http://localhost:11400;
   * mattn.tonic-water.com => http://localhost:11600;
