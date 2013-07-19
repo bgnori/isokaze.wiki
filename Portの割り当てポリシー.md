@@ -19,6 +19,19 @@
     * httpの次にくるようにする。
     * 例 id=1001のらあさんな11101がnginxからやってくる websocket portになる
 
+<pre>
+        location /ws/ {
+                proxy_pass        http://localhost:11101;
+                proxy_set_header  Host $http_host;
+                proxy_set_header  X-Real-IP  $remote_addr;
+                proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection "upgrade";
+        }
+</pre>
+
+
+
 # ユーザの割り当て
 
 |ID  |ユーザ       |
