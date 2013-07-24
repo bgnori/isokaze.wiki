@@ -1,6 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2013/7/25 0100~ Hostのkernel update + guest のdisk image full backup
  * 2013/7/16 22:30JSTごろVMwareのインスタンスを殺しました。またhost側のupdateを行いました。[[調査委員会]]
  * 2013/7/05 22:09JST Python 3.3.2
  * 2013/7/04 13:00JST Ruby 2.0.0.p247
