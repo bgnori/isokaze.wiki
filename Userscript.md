@@ -8,3 +8,4 @@
 
  * 関連情報
      * [sudo](http://linuxjm.sourceforge.jp/html/sudo/man8/sudo.8.html)
+     * [initctl](http://linuxjm.sourceforge.jp/html/util-linux/man8/need.8.html)
