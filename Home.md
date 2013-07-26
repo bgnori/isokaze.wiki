@@ -1,6 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2013/7/26 VMwareのインスタンスを殺しました。原因不明の200%ふたたび
  * 2013/7/25 0100~ Hostのkernel update + guest のdisk image full backup
  * 2013/7/16 22:30JSTごろVMwareのインスタンスを殺しました。またhost側のupdateを行いました。[[調査委員会]]
  * 2013/7/05 22:09JST Python 3.3.2
