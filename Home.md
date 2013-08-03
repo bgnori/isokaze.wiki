@@ -1,13 +1,10 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2013/8/3 uwanosoraさんのアカウントをロックしました。(活動がないため)
  * 2013/7/27 jenkisとsageを取り除きました。
  * 2013/7/26 VMwareのインスタンスを殺しました。原因不明の200%ふたたび
  * 2013/7/25 0100~ Hostのkernel update + guest のdisk image full backup
- * 2013/7/16 22:30JSTごろVMwareのインスタンスを殺しました。またhost側のupdateを行いました。[[調査委員会]]
- * 2013/7/05 22:09JST Python 3.3.2
- * 2013/7/04 13:00JST Ruby 2.0.0.p247
- * 2013/6/24 23:40JSTごろ、、VMwareのインスタンスを殺して再起動しました。原因不明
 
 
 ## How to:
@@ -67,6 +64,10 @@
 
 ## 過去のNotice
 
+* 2013/7/16 22:30JSTごろVMwareのインスタンスを殺しました。またhost側のupdateを行いました。[[調査委員会]]
+* 2013/7/05 22:09JST Python 3.3.2
+* 2013/7/04 13:00JST Ruby 2.0.0.p247
+* 2013/6/24 23:40JSTごろ、、VMwareのインスタンスを殺して再起動しました。原因不明
 * nginxの設定が変更されました。 proxy_set_header Host $http_host;
 * 2013/6/16 22:00JST DNS hosting業者を変更しました。古いDNS hostingもまだ使われています。
 * 2013/6/15 10:00JSTごろ、VMwareのインスタンスを殺して再起動しました。原因不明
