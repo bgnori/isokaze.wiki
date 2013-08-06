@@ -1,6 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2013/8/6 10:30 RabbitMQをいれました 
  * 2013/8/5 20:35 再起動. 原因不明の負荷増大
  * 2013/8/3 18:55 再起動. 原因不明の負荷増大
  * 2013/8/3 uwanosoraさんのアカウントをロックしました。(活動がないため)
@@ -35,6 +36,7 @@
   * sbwhitecap (https://twitter.com/sbwhitecap)
 
 ## apt-getでinstalledなつもりの物 
+  * [RabbitMQ](http://www.rabbitmq.com/)
   * jdk
   * vim
   * tmux
