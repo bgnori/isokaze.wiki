@@ -1,6 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2013/8/20 s_of_p(shun)さんを追加しました
  * 2013/8/12 memcacehed のportを11211から10211に変更しました
  * 2013/8/6 10:30 RabbitMQをいれました 
  * 2013/8/5 20:35 再起動. 原因不明の負荷増大
