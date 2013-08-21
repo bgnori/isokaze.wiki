@@ -1,6 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2013/8/21 メンテナンスの方針：再起動を伴うものはSat/Sun AM（JST)に行う。
  * 2013/8/20 21:00 頃, 再起動しました.  Kernel Update.
  * 2013/8/20 s_of_p(shun)さんを追加しました
  * 2013/8/12 memcacehed のportを11211から10211に変更しました
