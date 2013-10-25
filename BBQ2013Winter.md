@@ -1,4 +1,4 @@
-a.k.a. thincaさんにVAIO Proを自慢される会
+またの名をthincaさんにVAIO Proを自慢される会もしくはたれをVAIO Proに掛ける会
 
 参加希望者はお名前と希望の日をどうぞ
 
