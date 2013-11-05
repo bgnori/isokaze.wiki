@@ -1,3 +1,6 @@
+
+![丸焼き](http://25.media.tumblr.com/880e2af7a4417e6ad0a8e146e6f26659/tumblr_mvsg7xzVN41qmo05qo1_500.jpg)
+
 参考情報
 
 * 肉を食べて社交する会です. Vimに関連した開発の会ではありません. Vimな人は多いと思いますが.
