@@ -6,6 +6,8 @@
 * 動き始めたのが遅いので, 設備が貧弱な会場になると思います. ご了承ください.
   * おそらく赤塚公園(http://www.tokyo-park.or.jp/park/format/index005.html)になります
   * ここはタープ（テント）が使えません.
+* 使用機材
+  * 前回とほぼ同じになる予定. http://www.bbqstyle.net/item_detail/itemCode,00403/ を軸に
 
 * いまのところ11/17で行こうと思います
 * 11/16はVimConfです. 遠方からいらっしゃるVimな人はご参考までに.
