@@ -25,8 +25,9 @@
 
 素材
 
+* ターキー, ラム, ステーキ系 http://www.nissinham.co.jp/nwd/
 * ホタテ http://www.hotate-ya.com/
-* サンマ
+* サンマ http://www.ishiwatashoten.co.jp/b_item/sengyo/sengyo001.html#1
 
 ![サンマもいいね](http://25.media.tumblr.com/656da02dcccfe36c2193878b72e25670/tumblr_munnmlDKFv1qcqfxpo1_500.jpg)
 
