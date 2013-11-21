@@ -10,6 +10,8 @@
 
  “ネットの知り合いに本名言う危険性よりリアルの知り合いにHN言う危険性の方がはるかに高い” 
 
+* Not The meat You're Looking For 
+
 基本
 
 * 焼き方の種類 http://www.jbbqa.org/bbq_master/04.htm
