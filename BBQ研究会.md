@@ -15,6 +15,7 @@
 基本
 
 * 焼き方の種類 http://www.jbbqa.org/bbq_master/04.htm
+  * 3段階にするの大事. そのためにも炭の粒度がそろっていた方がやりやすい
 * 下味のタイミング http://www.lifehacker.jp/2009/06/post_911.html 
   * ラムは前日はなんか納得
 
