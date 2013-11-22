@@ -37,6 +37,7 @@
 * 神奈川県 http://1000enpark.com/park/kanagawa/
   * 玄海田公園バーベキュー場 営業: 3-12月 http://digiq.jp/genkaida/
   * 本牧山頂公園 http://sancho-yokohamaueki.com/bbq
+  * 海の公園 3-11月 http://www2.umino-kouen.net/facilities/barbecue/ http://1000enpark.com/park/kanagawa/yoko_kanazawa/umi.html
 
 画像素材
 
