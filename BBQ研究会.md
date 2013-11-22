@@ -31,6 +31,7 @@
 * ホタテ http://www.hotate-ya.com/
 * サンマ http://www.ishiwatashoten.co.jp/b_item/sengyo/sengyo001.html#1
 
+
 場所
 
 * 東京都 
@@ -38,6 +39,7 @@
   * 玄海田公園バーベキュー場 営業: 3-12月 http://digiq.jp/genkaida/
   * 本牧山頂公園 http://sancho-yokohamaueki.com/bbq
   * 海の公園 3-11月 http://www2.umino-kouen.net/facilities/barbecue/ http://1000enpark.com/park/kanagawa/yoko_kanazawa/umi.html
+  * 悪名高き二子玉川 さすがに認知度が高いだけの環境になっている. 良くも悪くも http://gordon-bbq.com/blog/2010/04/264/
 
 画像素材
 
