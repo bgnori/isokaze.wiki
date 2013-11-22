@@ -31,6 +31,13 @@
 * ホタテ http://www.hotate-ya.com/
 * サンマ http://www.ishiwatashoten.co.jp/b_item/sengyo/sengyo001.html#1
 
+場所
+
+* 東京都 
+* 神奈川県 http://1000enpark.com/park/kanagawa/
+  * 玄海田公園バーベキュー場 営業: 3-12月 http://digiq.jp/genkaida/
+  * 本牧山頂公園 http://sancho-yokohamaueki.com/bbq
+
 画像素材
 
 ![サンマもいいね](http://25.media.tumblr.com/656da02dcccfe36c2193878b72e25670/tumblr_munnmlDKFv1qcqfxpo1_500.jpg)
