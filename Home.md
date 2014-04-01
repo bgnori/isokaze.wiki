@@ -1,6 +1,8 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2014/4/1 kernel updateに伴い再起動.
+ * 2014/4/1 activityの無いアカウントと問題が生じたときに解決に不都合があると思われるアカウントを停止
  * 2014/2/12 Python3をPython3.3.4にしました.
  * 2014/3/20 Python3.4をインストールしました
  * 2014/3/20 Python2.7.6をインストールしました
@@ -22,10 +24,10 @@
    * [[userscript]]
 
 ## users
-  * ujihisa (https://twitter.com/ujm)
+  * アカウント停止中 ujihisa (https://twitter.com/ujm)
   * thinca (https://twitter.com/thinca)
   * raa0121 (https://twitter.com/raa0121)
-  * uwanosora (https://twitter.com/uwanosora_n)
+  * アカウント停止中 uwanosora (https://twitter.com/uwanosora_n)
   * mattn (https://twitter.com/mattn_jp)
   * momonga (https://twitter.com/supermomonga)
   * aoisensi (https://twitter.com/aoisensi)
