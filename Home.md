@@ -1,7 +1,9 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
- * 2914/4/25 各種Update作業. Kernel等.
+ * 2014/5/9
+   * golangを1.2.2にupdate.
+ * 2014/4/25 各種Update作業. Kernel等.
  * 2014/4/18 問題が生じたときに解決に不都合があると思われるアカウントを停止
  * 2014/4/1 kernel updateに伴い再起動.
  * 2014/4/1 activityの無いアカウントと問題が生じたときに解決に不都合があると思われるアカウントを停止
