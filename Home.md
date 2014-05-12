@@ -1,6 +1,9 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2014/5/13
+   * HostのKernelをVersion Up
+   * VMware Playerを6.0.2にUp
  * 2014/5/9
    * golangを1.2.2にupdate.
  * 2014/4/25 各種Update作業. Kernel等.
