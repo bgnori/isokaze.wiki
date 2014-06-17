@@ -1,6 +1,8 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2014/6/17
+   * kernelのversion upを行いました. 
  * 2014/5/13
    * HostのKernelをVersion Up
    * VMware Playerを6.0.2にUp
