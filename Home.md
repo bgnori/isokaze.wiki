@@ -1,6 +1,8 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2014/6/19
+   * golang 1.3を入れました. /usr/local/goにあります.
  * 2014/6/17
    * kernelのversion upを行いました. 
  * 2014/5/13
