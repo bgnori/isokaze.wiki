@@ -1,22 +1,13 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2014/10/23
+   * ルータのファームウェアアップデートに伴い止まってました.
  * 2014/9/19
    * golang 1.3.1にupdateしました.
    * nginx 1.7.5 にupdateしました.
  * 2014/6/19
    * golang 1.3を入れました. /usr/local/goにあります.
- * 2014/6/17
-   * kernelのversion upを行いました. 
- * 2014/5/13
-   * HostのKernelをVersion Up
-   * VMware Playerを6.0.2にUp
- * 2014/5/9
-   * golangを1.2.2にupdate.
- * 2014/4/25 各種Update作業. Kernel等.
- * 2014/4/18 問題が生じたときに解決に不都合があると思われるアカウントを停止
- * 2014/4/1 kernel updateに伴い再起動.
- * 2014/4/1 activityの無いアカウントと問題が生じたときに解決に不都合があると思われるアカウントを停止
 
 
 
@@ -77,6 +68,13 @@
   * [[golang]] 1.1
 
 ## 過去のNotice
+* 2014/6/17 kernelのversion upを行いました. 
+* 2014/5/13 HostのKernelをVersion Up, VMware Playerを6.0.2にUp
+* 2014/5/9 golangを1.2.2にupdate.
+* 2014/4/25 各種Update作業. Kernel等.
+* 2014/4/18 問題が生じたときに解決に不都合があると思われるアカウントを停止
+* 2014/4/1 kernel updateに伴い再起動.
+* 2014/4/1 activityの無いアカウントと問題が生じたときに解決に不都合があると思われるアカウントを停止
 * 2014/2/12 Python3をPython3.3.4にしました.
 * 2014/3/20 Python3.4をインストールしました
 * 2014/3/20 Python2.7.6をインストールしました
