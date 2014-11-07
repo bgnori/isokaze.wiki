@@ -1,6 +1,10 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2014/11/7
+   * videocardを交換し, VMwareを6.0.4に, hostをSL6.6に更新しました.
+ * 2014/11/5
+   * update中に生じたvideocardの故障のため停止しました
  * 2014/10/23
    * ルータのファームウェアアップデートに伴い止まってました.
  * 2014/9/19
