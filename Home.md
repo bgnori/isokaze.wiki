@@ -5,6 +5,7 @@
    * python3を3.4.2にupdate
    * python2を2.7.8にupdate
    * rubyを2.1.5にupdate
+   * golangを1.3.3にupdate
  * 2014/11/7
    * videocardを交換し, VMwareを6.0.4に, hostをSL6.6に更新しました.
  * 2014/11/5
