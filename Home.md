@@ -1,6 +1,9 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2014/12/11
+   * host のkernelをupdate
+   * golang 1.4にupdate(/usr/local/go/)
  * 2014/11/18
    * python3を3.4.2にupdate
    * python2を2.7.8にupdate
