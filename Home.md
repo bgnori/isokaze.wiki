@@ -2,7 +2,7 @@
 
 ## Notice:
  * 2015/2/10
-   * [[UnixBenchを実行]]しました.
+   * [[UnixBench]]を実行しました.
  * 2014/12/11
    * host のkernelをupdate
    * golang 1.4にupdate(/usr/local/go/)
