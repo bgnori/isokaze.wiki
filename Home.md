@@ -1,6 +1,8 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2015/4/24, 25
+   * メンテナンスのために停止します
  * 2015/2/10
    * [[UnixBench]]を実行しました.
  * 2014/12/11
