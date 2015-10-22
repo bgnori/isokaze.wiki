@@ -4,7 +4,7 @@
 
  * 2015/10/22 14.04にupgrade
 
-    nori@isokaze:~$ cat /etc/lsb-release 
+    nori@isokaze:~$ cat /etc/lsb-release
     DISTRIB_ID=Ubuntu
     DISTRIB_RELEASE=14.04
     DISTRIB_CODENAME=trusty
