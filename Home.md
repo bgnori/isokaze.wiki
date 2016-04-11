@@ -1,7 +1,7 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
- * 2016/4/11 @_tyru_ さんをuserに追加しました。
+ * 2016/4/11 @\_tyru\_ さんをuserに追加しました。
 
  * 2015/10/22 14.04にupgrade
 
