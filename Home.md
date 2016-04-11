@@ -2,6 +2,7 @@
 
 ## Notice:
  * 2016/4/11 @\_tyru\_ さんをuserに追加しました。
+   * shunさんのアカウントを停止しました。（ご利用がない、今後のご利用予定もないため）
 
  * 2015/10/22 14.04にupgrade
 
@@ -65,9 +66,11 @@
   * raa0121 (https://twitter.com/raa0121)
   * アカウント停止中 uwanosora (https://twitter.com/uwanosora_n)
   * mattn (https://twitter.com/mattn_jp)
-  * momonga (https://twitter.com/supermomonga)
+  * アカウント停止中 momonga (https://twitter.com/supermomonga)
   * aoisensi (https://twitter.com/aoisensi)
   * sbwhitecap (https://twitter.com/sbwhitecap)
+  * アカウント停止中 shun (https://twitter.com/s_of_p)
+  * tyru (https://twitter.com/_tyru_)
 
 ## apt-getでinstalledなつもりの物 
   * [RabbitMQ](http://www.rabbitmq.com/)
