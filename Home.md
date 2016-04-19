@@ -1,6 +1,9 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2016/4/19
+   * dnsの設定を変更しました
+   * sbwhitecapさんのアカウントを停止しました。
  * 2016/4/11 @\_tyru\_ さんをuserに追加しました。
    * shunさんのアカウントを停止しました。（ご利用がない、今後のご利用予定もないため）
 
