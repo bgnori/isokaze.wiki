@@ -4,13 +4,21 @@
  * 2016/7/4
    * 16.04 ltsにupgradeしました。
 
+
      nori@isokaze:~$ uname -a
+
      Linux isokaze 4.4.0-28-generic #47-Ubuntu SMP Fri Jun 24 10:09:13 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux
+
      nori@isokaze:~$ cat /etc/lsb-release
+
      DISTRIB_ID=Ubuntu
+
      DISTRIB_RELEASE=16.04
+
      DISTRIB_CODENAME=xenial
+
      DISTRIB_DESCRIPTION="Ubuntu 16.04 LTS"
+
 
  * 2016/4/19
    * dnsの設定を変更しました
