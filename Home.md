@@ -1,6 +1,9 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2016/11/30
+   *CPU fanが壊れたので交換した。
+
  * 2016/7/4
    * 16.04 ltsにupgradeしました。
 
