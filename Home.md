@@ -1,6 +1,10 @@
 # Welcome to the isokaze wiki!
 
 ## Notice:
+ * 2018/5/15
+   * network機材をreplace/configしました
+   * golang 1.10.2
+
  * 2016/11/30
    *CPU fanが壊れたので交換した。
 
